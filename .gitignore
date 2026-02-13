@@ -1,0 +1,11 @@
+# Backend virtual environment
+venv/
+env/
+.venv/
+backend/venv/
+backend/env/
+backend/.venv/
+
+# Frontend node_modules
+node_modules/
+frontend/node_modules/
